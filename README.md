@@ -16,6 +16,26 @@ It matches your stack (Next.js/React/TS/Tailwind + Node/Express/TS) and keeps th
 3. Copy `.env.example` to `.env` in `api/` and set your keys.
 4. Copy `.env.example` to `.env.local` in `web/` and set the API base URL.
 
+## Getting Started (Local)
+
+### API
+
+```
+cd api
+npm install
+npm run dev
+```
+
+### Web
+
+```
+cd web
+npm install
+npm run dev
+```
+
+Open `http://localhost:3000` and click **Start Session**.
+
 ## Run (local)
 
 ### API
@@ -45,4 +65,3 @@ Open `http://localhost:3000` and click **Start Session**.
 
 - `api/src/server.ts`: Express API that returns a signed URL
 - `web/app/page.tsx`: React client that starts the voice session
-
